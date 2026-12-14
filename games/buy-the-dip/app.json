@@ -1,0 +1,10 @@
+{
+  "id": "buy-the-dip",
+  "name": "Buy The Dip",
+  "version": "1.0.0",
+  "summary": "One button, 60 seconds, $1000. Buy low, sell high on a live chart.",
+  "icon": "charge",
+  "accent": "14F195",
+  "category": "games",
+  "permissions": ["led"]
+}

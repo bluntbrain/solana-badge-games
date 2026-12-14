@@ -1,0 +1,10 @@
+{
+  "id": "mert-rpc-rush",
+  "name": "Mert's RPC Rush",
+  "version": "1.0.0",
+  "summary": "Serve the requests in time or the RPC goes down. A rhythm game. Fan parody.",
+  "icon": "audio",
+  "accent": "FF8A00",
+  "category": "games",
+  "permissions": ["led"]
+}

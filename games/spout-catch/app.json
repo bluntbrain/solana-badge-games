@@ -1,0 +1,10 @@
+{
+  "id": "spout-catch",
+  "name": "Spout Catch",
+  "version": "1.0.0",
+  "summary": "Catch green stock candles in your vault. Dodge the red ones.",
+  "icon": "play",
+  "accent": "0168FF",
+  "category": "games",
+  "permissions": ["led"]
+}

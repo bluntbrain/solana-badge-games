@@ -1,0 +1,10 @@
+{
+  "id": "to-the-moon",
+  "name": "To The Moon",
+  "version": "1.0.0",
+  "summary": "Tap to boost your rocket through the red candles. How high can you go?",
+  "icon": "star",
+  "accent": "14F195",
+  "category": "games",
+  "permissions": ["led"]
+}

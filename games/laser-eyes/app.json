@@ -1,0 +1,10 @@
+{
+  "id": "laser-eyes",
+  "name": "Laser Eyes",
+  "version": "1.0.0",
+  "summary": "Laser the bears before they cross the line. Hold off the bear market.",
+  "icon": "eye",
+  "accent": "FF2D2D",
+  "category": "games",
+  "permissions": ["led"]
+}

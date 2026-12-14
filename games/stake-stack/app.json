@@ -1,0 +1,10 @@
+{
+  "id": "stake-stack",
+  "name": "Stake Stack",
+  "version": "1.0.0",
+  "summary": "Drop the sliding blocks and stack your stake. Miss the tower and get slashed.",
+  "icon": "list",
+  "accent": "9945FF",
+  "category": "games",
+  "permissions": ["led"]
+}

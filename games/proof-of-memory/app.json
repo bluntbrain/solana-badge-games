@@ -1,0 +1,10 @@
+{
+  "id": "proof-of-memory",
+  "name": "Proof of Memory",
+  "version": "1.0.0",
+  "summary": "Watch the pads and LEDs, repeat the pattern. How many blocks can you confirm?",
+  "icon": "bulb",
+  "accent": "9945FF",
+  "category": "games",
+  "permissions": ["led"]
+}

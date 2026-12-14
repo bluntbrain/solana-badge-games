@@ -1,0 +1,10 @@
+{
+  "id": "slot-leader",
+  "name": "Slot Leader",
+  "version": "1.0.0",
+  "summary": "A light races across the LEDs. Press when it hits your slot to produce a block.",
+  "icon": "bulb",
+  "accent": "9945FF",
+  "category": "games",
+  "permissions": ["led"]
+}

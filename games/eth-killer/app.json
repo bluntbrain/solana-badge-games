@@ -1,0 +1,10 @@
+{
+  "id": "eth-killer",
+  "name": "ETH Killer",
+  "version": "1.0.0",
+  "summary": "Fly the Solana ship and blast the gas fees before they land. A meme game.",
+  "icon": "star",
+  "accent": "9945FF",
+  "category": "games",
+  "permissions": ["led"]
+}

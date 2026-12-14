@@ -1,0 +1,10 @@
+{
+  "id": "restart-the-chain",
+  "name": "Restart The Chain",
+  "version": "1.0.0",
+  "summary": "The 8 LEDs are validators. Keep them online or Solana goes down.",
+  "icon": "charge",
+  "accent": "14F195",
+  "category": "games",
+  "permissions": ["led"]
+}

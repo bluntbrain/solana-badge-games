@@ -1,0 +1,10 @@
+{
+  "id": "sombra-shadow-run",
+  "name": "Sombra Shadow Run",
+  "version": "1.0.0",
+  "summary": "Sneak your token past the spotlights into the shielded pool.",
+  "icon": "eye",
+  "accent": "FFFFFF",
+  "category": "games",
+  "permissions": ["led"]
+}

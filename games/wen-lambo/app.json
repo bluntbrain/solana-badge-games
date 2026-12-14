@@ -1,0 +1,10 @@
+{
+  "id": "wen-lambo",
+  "name": "Wen Lambo",
+  "version": "1.0.0",
+  "summary": "Switch lanes, dodge the dips and the rugs, grab coins. Wen lambo? Now.",
+  "icon": "charge",
+  "accent": "F5C542",
+  "category": "games",
+  "permissions": ["led"]
+}

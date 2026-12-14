@@ -1,0 +1,10 @@
+{
+  "id": "rug-smash",
+  "name": "Rug Smash",
+  "version": "1.0.0",
+  "summary": "Smash the rugs before they get pulled. Do not hit the builders.",
+  "icon": "bell",
+  "accent": "EB54BC",
+  "category": "games",
+  "permissions": ["led"]
+}

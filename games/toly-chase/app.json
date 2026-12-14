@@ -1,0 +1,10 @@
+{
+  "id": "toly-chase",
+  "name": "Toly Chase",
+  "version": "1.0.0",
+  "summary": "Chase toly around the venue for selfies before security stops you. Fan parody.",
+  "icon": "gps",
+  "accent": "9945FF",
+  "category": "games",
+  "permissions": ["led"]
+}
